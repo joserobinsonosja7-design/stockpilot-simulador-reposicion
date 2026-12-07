@@ -3,13 +3,11 @@
 Aplicación web estática para explorar necesidades de reposición con datos ficticios. No necesita instalar dependencias ni configurar un backend.
 
 ## Ejecutar
-
 - Abre `index.html` en un navegador moderno; o
 - Desde la carpeta del proyecto, ejecuta `python -m http.server 8000` y abre <http://localhost:8000>.
 
 ## Probar con los datos de ejemplo
-
-En la aplicación, elige **Cargar datos**, selecciona `data/inventario-ejemplo.csv` e importa el catálogo. También puedes iniciar con el catálogo de demostración que ya aparece al abrir la página.
+En la aplicación, elige **Cargar datos**, selecciona `inventario-ejemplo.csv` (incluido en la raíz del repositorio) e importa el catálogo. También puedes iniciar con el catálogo de demostración que ya aparece al abrir la página.
 
 El CSV usa estas columnas:
 
@@ -26,7 +24,6 @@ El CSV usa estas columnas:
 | `en_camino` | No | Unidades ya solicitadas al proveedor |
 
 ## Regla de cálculo
-
 `stock objetivo = demanda diaria × (plazo de entrega + horizonte de cobertura) + stock de seguridad`
 
 `cantidad sugerida = máximo(0, stock objetivo − stock actual − unidades en camino)`
@@ -34,7 +31,6 @@ El CSV usa estas columnas:
 El horizonte inicial es de 14 días y se puede cambiar al ejecutar la simulación. Las estimaciones son orientativas: revisa los datos y las restricciones del proveedor antes de realizar compras reales.
 
 ## Funciones
-
 - Revisar indicadores, cobertura por categoría y productos prioritarios.
 - Buscar y filtrar por estado y categoría.
 - Agregar productos manualmente o importar un catálogo CSV.
@@ -44,13 +40,4 @@ El horizonte inicial es de 14 días y se puede cambiar al ejecutar la simulació
 La aplicación funciona enteramente en el navegador. Los cambios manuales viven en la sesión actual; no se guardan en un servidor.
 
 ## Privacidad y seguridad
-
 Este repositorio no necesita contraseñas ni claves de API. No incluyas datos reales de clientes, proveedores o ventas en el CSV de ejemplo ni en capturas públicas.
-
-## Publicación
-
-El sitio se puede servir con GitHub Pages desde la raíz de la rama `main`. Al habilitar Pages, la URL tendrá el formato `https://<usuario>.github.io/<repositorio>/`.
-
-## Licencia
-
-Sin licencia de redistribución asignada por ahora. Consulta al autor antes de reutilizar el código fuera de esta evaluación.
