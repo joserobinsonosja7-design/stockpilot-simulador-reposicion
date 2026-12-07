@@ -1,0 +1,16 @@
+# Local data and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Local work and generated artifacts
+work/
+outputs/
+node_modules/
+dist/
+.DS_Store
+Thumbs.db

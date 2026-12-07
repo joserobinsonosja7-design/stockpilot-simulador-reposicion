@@ -1,0 +1,13 @@
+sku,nombre,categoria,stock,demanda_diaria,plazo_dias,stock_seguridad,costo_unitario,en_camino
+BEV-1042,Agua mineral sin gas 600 ml,Bebidas,84,18,4,24,1.8,0
+BEV-1088,Jugo de naranja 1 L,Bebidas,42,9,5,12,5.9,0
+DRY-2031,Arroz extra 5 kg,Abarrotes,126,12,3,20,18.5,24
+DRY-2055,Aceite vegetal 1 L,Abarrotes,29,11,6,15,8.4,0
+DRY-2110,Fideos spaghetti 500 g,Abarrotes,68,14,4,18,3.2,0
+HOM-3104,Detergente líquido 2 L,Limpieza,17,5,7,10,22.9,0
+HOM-3162,Papel higiénico x12,Limpieza,53,7,5,14,16.8,12
+PER-4018,Shampoo hidratante 400 ml,Cuidado personal,33,4,6,8,19.9,0
+PER-4071,Pasta dental menta 90 g,Cuidado personal,19,8,5,12,6.5,0
+BEV-1134,Café molido clásico 250 g,Bebidas,61,6,4,10,14.5,0
+DRY-2208,Leche evaporada 400 g,Abarrotes,94,16,3,20,4.3,30
+HOM-3220,Lavavajillas limón 750 ml,Limpieza,11,3,8,8,7.6,0
